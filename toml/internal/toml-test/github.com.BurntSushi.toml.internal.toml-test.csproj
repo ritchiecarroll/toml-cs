@@ -34,7 +34,9 @@
     <InterceptorsNamespaces>$(InterceptorsNamespaces);go2cs.Interceptors</InterceptorsNamespaces>
     <WarningsAsErrors>$(WarningsAsErrors);CS8032;CS8034;CS8784;CS8785;CS9057</WarningsAsErrors>
     <!-- What this package's conversion is a function of; nugetgo-pack.ps1 checks its validation proof names the same -->
-    <GoInputDigest>sha256-9b2e3c125bfc4c887650d3bffc6b65566fe89143a8b974244886fc73434363a2</GoInputDigest>
+    <GoInputDigest>sha256-e66548da1479a7946142ef176c638b22564c2355b02516d2c40e4a47f15347d7</GoInputDigest>
+    <!-- The go2cs release that converted this package; go.lib stops a build against go.* packages it is too old for (GO2CS3005) -->
+    <GoConvertedWith>1.26.12.2</GoConvertedWith>
   </PropertyGroup>
 
   <!-- //go:embed payloads. LogicalName is `go.embed/<import-path>[_test]/<path>`, which the

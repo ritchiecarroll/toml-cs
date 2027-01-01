@@ -360,8 +360,7 @@ internal static Test runInvalid⁔(/*this*/ Test t, Parser p, fs.FS fsys) { GoFr
     }
 
     var (ctx, cancel) = context.WithTimeout(context.Background(), t.Timeout);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
 
     if (t.Encoder) {
         (t.Output, t.OutputFromStderr, err) = p.Encode(ctx, t.Input);
@@ -391,8 +390,7 @@ internal static Test runValid⁔(/*this*/ Test tʗp, Parser p, fs.FS fsys) { GoF
     }
 
     var (ctx, cancel) = context.WithTimeout(context.Background(), t.Timeout);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
 
     if (t.Encoder) {
         (t.Output, t.OutputFromStderr, err) = p.Encode(ctx, t.Input);

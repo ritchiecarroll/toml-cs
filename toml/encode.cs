@@ -443,7 +443,7 @@ internal static void eMap⁔(/*this*/ ж<Encoder> Ꮡenc, Key key, reflect.Value
             if (inline) {
                 Ꮡenc.writeKeyValue(new Key(new @string[]{mapKey.String()}.slice()), val, true);
                 if (trailC || i != len(mapKeys) - 1) {
-                    Ꮡenc.Value.write(", ");
+                    Ꮡenc.write(", ");
                 }
             } else {
                 Ꮡenc.encode(keyʗ1.add(mapKey.String()), val);
@@ -543,7 +543,7 @@ internal static void eStruct⁔(/*this*/ ж<Encoder> Ꮡenc, Key key, reflect.Va
             if (inline) {
                 Ꮡenc.writeKeyValue(new Key(new @string[]{keyName}.slice()), fieldVal, true);
                 if (fieldIndex[0] != totalFields - 1) {
-                    Ꮡenc.Value.write(", ");
+                    Ꮡenc.write(", ");
                 }
             } else {
                 Ꮡenc.encode(keyʗ1.add(keyName), fieldVal);

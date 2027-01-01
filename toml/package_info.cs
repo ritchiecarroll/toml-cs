@@ -140,8 +140,8 @@ public static partial class toml_package
     internal partial struct tomlBaseType {}
     internal partial struct tomlEncodeError {}
     public partial interface Marshaler {}
-    [GoLocalName("TextMarshaler")] public partial interface TextMarshalerᴅ {}
-    [GoLocalName("TextUnmarshaler")] public partial interface TextUnmarshalerᴅ {}
+    [GoLocalName("TextMarshaler", Stored = typeof(go.encoding_package.TextMarshaler))] public partial interface TextMarshalerᴅ {}
+    [GoLocalName("TextUnmarshaler", Stored = typeof(go.encoding_package.TextUnmarshaler))] public partial interface TextUnmarshalerᴅ {}
     public partial interface Unmarshaler {}
     public partial struct Decoder {}
     public partial struct Encoder {}
@@ -226,7 +226,7 @@ public static partial class toml_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class tomlᴛDecoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (MetaData, error) Decode(this ref Decoder dec, any v) => toml_package.Decode⁔(ref dec, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (MetaData, error) Decode(this ref Decoder dec, any v) => toml_package.Decode⁔(ref dec, v);
 }
 partial class tomlᴛEncoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Encode(this ж<Encoder> Ꮡenc, any v) => toml_package.Encode⁔(Ꮡenc, v);
@@ -268,10 +268,10 @@ partial class tomlᴛMetaData {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unifyAnything(this ref MetaData md, any data, reflect.Value rv) => toml_package.unifyAnything⁔(ref md, data, rv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unifyText(this ref MetaData md, any data, encoding.TextUnmarshaler v) => toml_package.unifyText⁔(ref md, data, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error badtype(this ref MetaData md, @string dst, any data) => toml_package.badtype⁔(ref md, dst, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseErr(this ref MetaData md, error err) => toml_package.parseErr⁔(ref md, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error parseErr(this ref MetaData md, error err) => toml_package.parseErr⁔(ref md, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error e(this ref MetaData md, @string format, params ꓸꓸꓸany argsʗp) => toml_package.e⁔(ref md, format, argsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsDefined(this ref MetaData md, params ꓸꓸꓸstring keyʗp) => toml_package.IsDefined⁔(ref md, keyʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Type(this ref MetaData md, params ꓸꓸꓸstring keyʗp) => toml_package.Type⁔(ref md, keyʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Type(this ref MetaData md, params ꓸꓸꓸstring keyʗp) => toml_package.Type⁔(ref md, keyʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<Key> Keys(this ref MetaData md) => toml_package.Keys⁔(ref md);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<Key> Undecoded(this ref MetaData md) => toml_package.Undecoded⁔(ref md);
 }
@@ -357,10 +357,10 @@ partial class tomlᴛlexer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static stateFn errorControlChar(this ж<lexer> Ꮡlx, rune cc) => toml_package.errorControlChar⁔(Ꮡlx, cc);
 }
 partial class tomlᴛparser {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void panicErr(this ref parser p, item it, error err) => toml_package.panicErr⁔(ref p, it, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void panicErr(this ref parser p, item it, error err) => toml_package.panicErr⁔(ref p, it, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void panicItemf(this ref parser p, item it, @string format, params ꓸꓸꓸany vʗp) => toml_package.panicItemf⁔(ref p, it, format, vʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void panicf(this ref parser p, @string format, params ꓸꓸꓸany vʗp) => toml_package.panicf⁔(ref p, format, vʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static item next(this ref parser p) => toml_package.next⁔(ref p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static item next(this ref parser p) => toml_package.next⁔(ref p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static item nextPos(this ref parser p) => toml_package.nextPos⁔(ref p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void bug(this ref parser p, @string format, params ꓸꓸꓸany vʗp) => toml_package.bug⁔(ref p, format, vʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static item expect(this ref parser p, itemType typ) => toml_package.expect⁔(ref p, typ);

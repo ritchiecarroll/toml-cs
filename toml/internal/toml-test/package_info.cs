@@ -71,7 +71,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("github.com/BurntSushi/toml@v1.6.0/internal/toml-test/json.go", "json.cs", "AAgigpSktLiCgoKogpSClIKmloKCgqaCgoK6goKmpoKCgqaCgriCqoKCpqaCgoKmgoKmgqaCqIKogoK2goKolKSkgpTIgoKqpoSCgpKCqqaCgqaCgqaCqqbK7oKCgqaCgqaCgpSCqqaCgpSUpoKClIKUgpSmgryC", "", "", "70=fmtType/1/1/1;230=fmtHashV/1/1/3,fmtType/1/1/3;235=fmtHashV/1/2/3,fmtHashV/2/2/3")]
-[assembly: GoPositionMap("github.com/BurntSushi/toml@v1.6.0/internal/toml-test/runner.go", "runner.cs", "ACJIgoKClAAylgGCqKKClIKCgpSCuJiCgoKUpoKAgraCgIK2AAISooKClIKUgpSClIKigpSUlAAIEoKC3IKCgoKCgqaCgpKQgKSUgoKUlIKCgpSmgpSmgpSUmoKCgpSkqISAgraSgpSCpoKCgriCuqKCgqaCgpSCgoKCgriogoKCgqaCgqaUlKaCgoKmpqKCgoKUgoKCgoK4gpSUgoKogoKUpoKCgoKmgqSClJSClIKUgpSmooKCgraCpIKUlIKUgqSClISCuoKCgqSChJSogoK2goKmqLKCgoKUprKCpoKCgpSmwoKCgqaClJTCgoKClIKClKiCgpSmooKUoqY=", "217-243:1;218-218:1.1;247-250:2;269-286:1", "", "107=Join/1/1/1", "364:17,395:17", "196:56,197:17")]
+[assembly: GoPositionMap("github.com/BurntSushi/toml@v1.6.0/internal/toml-test/runner.go", "runner.cs", "ACJIgoKClAAylgGCqKKClIKCgpSCuJiCgoKUpoKAgraCgIK2AAISooKClIKUgpSClIKigpSUlAAIEoKC3IKCgoKCgqaCgpKQgKSUgoKUlIKCgpSmgpSmgpSUmoKCgpSkqISAgraSgpSCpoKCgriCuqKCgqaCgpSCgoKCgriogoKCgqaCgqaUlKaCgoKmpqKCgoKUgoKCgoK4gpSUgoKogoKUpoKCgoKmgpSClJSClIKUgpSmooKCgraClIKUlIKUgqSClISCuoKCgqSChJSogoK2goKmqLKCgoKUprKCpoKCgpSmwoKCgqaClJTCgoKClIKClKiCgpSmooKUoqY=", "217-243:1;218-218:1.1;247-250:2;269-286:1", "", "107=Join/1/1/1", "363:17,393:17", "196:56,197:17")]
 [assembly: GoPositionMap("github.com/BurntSushi/toml@v1.6.0/internal/toml-test/toml.go", "toml.cs", "AAwqgoKCvIKqppSkgoKUpLS4goKCppaCgoKmgoKCuoKCpqaKgoKCgqaCgriCqoKCpqiCgpS0pJS0pIKqgoK4poK0pKiClIKUtLiigoKUgg==", "", "", "16=fmtVal/1/2/3,fmtType/1/2/3,fmtVal/2/2/3,fmtType/2/2/3;21=fmtVal/1/2/3,fmtType/1/2/3,fmtVal/2/2/3,fmtType/2/2/3")]
 [assembly: GoPositionMap("github.com/BurntSushi/toml@v1.6.0/internal/toml-test/version.go", "version.cs", "AAkQ")]
 // </GoSourcePositionMaps>
@@ -163,7 +163,7 @@ partial class tomltestᴛCommandParser {
 }
 partial class tomltestᴛRunner {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<@string>, error) List(this Runner r) => tomltest_package.List⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Tests, error) Run(this Runner rʗp) => tomltest_package.Run⁔(rʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Tests, error) Run(this Runner rʗp) => tomltest_package.Run⁔(rʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error findTOML(this Runner r, @string path, ж<slice<@string>> ᏑappendTo, slice<@string> exclude) => tomltest_package.findTOML⁔(r, path, ᏑappendTo, exclude);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) findTests(this ж<Runner> Ꮡr) => tomltest_package.findTests⁔(Ꮡr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool hasSkip(this Runner r, @string path) => tomltest_package.hasSkip⁔(r, path);
